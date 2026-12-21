@@ -30,6 +30,6 @@
 	</PackageReference>
 	<PackageReference Include="QIQI.EProjectFile" Version="1.7.4" />
 	<PackageReference Include="QuikGraph" Version="2.5.0" />
-	<PackageReference Include="YamlDotNet" Version="12.0.0" />
+	<PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
